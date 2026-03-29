@@ -80,8 +80,8 @@ ai-wealth-coach/
 - Deploy
 
 ## Live Demo
-Frontend: https://your-app.vercel.app  
-Backend: https://your-api.onrender.com
+Frontend: https://prote-x-hack-2-win-client.vercel.app/ 
+Backend: https://.onrender.com
 
 ## Future Scope
 - UPI integration
